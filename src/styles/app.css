@@ -1,0 +1,47 @@
+/* Identidad ArenaGG: fondo azul noche, violeta para acciones y ámbar para premios */
+@import url("https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@600;700&family=Inter:wght@400;500;600&display=swap");
+
+:root, [data-bs-theme="dark"] {
+  --arena-bg: #0d1020;
+  --arena-surface: #161a30;
+  --arena-line: #262b4a;
+  --arena-violet: #7c5cff;
+  --arena-amber: #ffb347;
+  --bs-body-bg: var(--arena-bg);
+  --bs-body-font-family: "Inter", system-ui, sans-serif;
+  --bs-border-color: var(--arena-line);
+  --bs-link-color-rgb: 167, 148, 255;
+  --bs-link-hover-color-rgb: 200, 188, 255;
+}
+
+h1, h2, h3, .h1, .h2, .h3, .h4, .h5, .arena-brand { font-family: "Chakra Petch", system-ui, sans-serif; letter-spacing: .01em; }
+
+.btn-primary { --bs-btn-bg: var(--arena-violet); --bs-btn-border-color: var(--arena-violet); --bs-btn-hover-bg: #6a48f0; --bs-btn-hover-border-color: #6a48f0; --bs-btn-active-bg: #5b3ad9; --bs-btn-disabled-bg: var(--arena-violet); --bs-btn-disabled-border-color: var(--arena-violet); }
+.form-control:focus, .form-select:focus { border-color: var(--arena-violet); box-shadow: 0 0 0 .2rem rgba(124, 92, 255, .25); }
+
+.arena-nav { background: rgba(13, 16, 32, .92); border-bottom: 1px solid var(--arena-line); backdrop-filter: blur(6px); }
+.arena-brand { font-size: 1.4rem; color: #fff; }
+.arena-brand span { color: var(--arena-amber); }
+.arena-nav .nav-link.active { color: #fff; border-bottom: 2px solid var(--arena-violet); }
+
+.arena-hero { padding: 5rem 0 4rem; background: radial-gradient(circle at 85% 20%, rgba(124, 92, 255, .35), transparent 45%), linear-gradient(180deg, #121633, var(--arena-bg)); border-bottom: 1px solid var(--arena-line); }
+.arena-hero h1 { font-size: clamp(2.2rem, 5vw, 3.6rem); max-width: 16ch; text-wrap: balance; }
+.arena-eyebrow { font-size: .75rem; font-weight: 600; letter-spacing: .12em; text-transform: uppercase; color: var(--arena-amber); }
+
+.arena-card { display: block; background: var(--arena-surface); border: 1px solid var(--arena-line); border-radius: 12px; color: inherit; text-decoration: none; }
+.arena-card .table { --bs-table-bg: transparent; }
+.torneo-card { padding: 1.1rem; transition: border-color .15s, transform .15s; }
+.torneo-card:hover, .panel-card:hover { border-color: var(--arena-violet); transform: translateY(-2px); }
+.panel-card { padding: 1.1rem; display: grid; gap: .25rem; transition: border-color .15s, transform .15s; }
+.panel-card strong { font: 700 2rem "Chakra Petch", sans-serif; }
+
+.premio { color: var(--arena-amber); }
+.estado { font-size: .72rem; font-weight: 600; padding: .2rem .55rem; border-radius: 999px; white-space: nowrap; }
+.estado-PROXIMO { background: rgba(124, 92, 255, .2); color: #c3b5ff; }
+.estado-EN_CURSO { background: rgba(46, 204, 113, .18); color: #7ee2a8; }
+.estado-FINALIZADO { background: rgba(255, 255, 255, .08); color: #aab0c8; }
+.marcador .puntaje { font: 700 1.5rem "Chakra Petch", sans-serif; font-variant-numeric: tabular-nums; }
+.tag { display: inline-grid; place-items: center; min-width: 3.2rem; height: 3.2rem; border-radius: 10px; background: rgba(124, 92, 255, .2); color: #d4caff; font: 700 1rem "Chakra Petch", sans-serif; }
+
+.arena-footer { margin-top: 4rem; padding: 1.5rem 0; border-top: 1px solid var(--arena-line); color: #8a90ad; font-size: .85rem; }
+@media (prefers-reduced-motion: reduce) { .torneo-card, .panel-card { transition: none; } .torneo-card:hover, .panel-card:hover { transform: none; } }
